@@ -1,0 +1,16 @@
+{
+  "name": "@modue/simhub",
+  "version": "1.0.0",
+  "description": "SimHub racing telemetry integration for Modue - display live race data and control car functions",
+  "main": "index.js",
+  "author": "ddrayne",
+  "license": "MIT",
+  "devMode": true,
+  "keywords": [
+    "simhub",
+    "racing",
+    "telemetry",
+    "sim-racing",
+    "modue"
+  ]
+}
